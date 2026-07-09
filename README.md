@@ -1,6 +1,6 @@
-# 🍳 CookTools
+# 🍳 CrispCook
 
-A professional, SEO-first website offering **30 free cooking, baking and nutrition tools** — built with **Next.js 16 (App Router)**, **TypeScript** and **Tailwind CSS v4**. Every tool is a fully static, instantly-loading page with structured data, ready for **Google AdSense** and search engines.
+A professional, SEO-first website offering **30 free cooking, baking and nutrition tools** — built with **Next.js 16 (App Router)**, **TypeScript** and **Tailwind CSS v4**, hosted at **CrispCook.com**. Every tool is a fully static, instantly-loading page with structured data, ready for **Google AdSense** and search engines.
 
 ## ✨ Highlights
 
@@ -47,8 +47,8 @@ Open [`lib/site.ts`](lib/site.ts) and set:
 
 | Field | What to change |
 |-------|----------------|
-| `url` | Your real production domain (used for canonical URLs, sitemap, OG) |
-| `adsensePublisherId` | Your `ca-pub-XXXXXXXXXXXXXXXX` id — this also enables the AdSense script |
+| `url` | Your real production domain — already set to `https://crispcook.com` |
+| `adsensePublisherId` | Already set to `ca-pub-2475160357256110` |
 | `email`, `social` | Contact email and social profiles |
 | `googleSiteVerification` | Google Search Console verification token (optional) |
 

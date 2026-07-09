@@ -153,9 +153,9 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     return settingsCache.data;
   }
   const data = await readJsonFile<SiteSettings>(settingsPath, {
-    siteName: "CookTools",
+    siteName: "CrispCook",
     tagline: "Free Cooking, Kitchen & Nutrition Tools",
-    description: "CookTools is a free suite of practical cooking, baking, kitchen, and nutrition calculators built to help home cooks make faster, more accurate decisions.",
+    description: "CrispCook is a free suite of practical cooking, baking, kitchen, and nutrition calculators built to help home cooks make faster, more accurate decisions.",
     keywords: [
       "cooking calculator",
       "kitchen tools",
@@ -168,16 +168,16 @@ export async function getSiteSettings(): Promise<SiteSettings> {
     logoText: "🍳",
     logoUrl: "",
     faviconUrl: "/favicon.ico",
-    siteUrl: "https://cooktools.app",
-    author: "CookTools Editorial Team",
-    email: "hello@cooktools.app",
+    siteUrl: "https://crispcook.com",
+    author: "CrispCook Editorial Team",
+    email: "hello@crispcook.com",
     locale: "en_US",
     themeColor: "#059669",
     twitterHandle: "",
     social: { twitter: "", pinterest: "", facebook: "" },
     googleSiteVerification: "",
     ads: {
-      publisherId: "ca-pub-0000000000000000",
+      publisherId: "ca-pub-2475160357256110",
       homepageBannerSlot: "",
       categoryBannerSlot: "",
       toolInlineSlot: "",

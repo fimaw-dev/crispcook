@@ -17,17 +17,17 @@
     {
       "id": "welcome-to-cooktools-blog",
       "slug": "welcome-to-cooktools-blog",
-      "title": "Welcome to the CookTools Blog",
-      "excerpt": "Why we built CookTools and what you can expect from our cooking, kitchen, and nutrition content.",
-      "content": "## Welcome\n\nCookTools started as a collection of fast, practical calculators for home cooks. This blog expands that idea with explainers, food-planning guides, and behind-the-tool articles that help readers understand the numbers they use.\n\n## What we publish\n\nWe focus on useful, evergreen content: recipe scaling advice, ingredient conversions, hydration and macro explainers, and kitchen workflow articles.\n\n## Our standard\n\nWe aim to keep articles specific, easy to verify, and clearly separated from medical or professional advice. When a topic is estimate-based, we say so directly.",
+"title": "Welcome to the CrispCook Blog",
+      "excerpt": "Why we built CrispCook and what you can expect from our cooking, kitchen, and nutrition content.",
+      "content": "## Welcome\n\nCrispCook started as a collection of fast, practical calculators for home cooks. This blog expands that idea with explainers, food-planning guides, and behind-the-tool articles that help readers understand the numbers they use.\n\n## What we publish\n\nWe focus on useful, evergreen content: recipe scaling advice, ingredient conversions, hydration and macro explainers, and kitchen workflow articles.\n\n## Our standard\n\nWe aim to keep articles specific, easy to verify, and clearly separated from medical or professional advice. When a topic is estimate-based, we say so directly.",
       "category": "guides",
-      "tags": ["welcome", "editorial"],
+      "tags": ["welcome", "cooking", "nutrition"],
       "published": true,
-      "publishedAt": "2026-06-26",
-      "updatedAt": "2026-06-26",
-      "author": "CookTools Editorial Team",
-      "seoTitle": "Welcome to the CookTools Blog",
-      "seoDescription": "Learn what the CookTools blog covers, from recipe math explainers to kitchen and nutrition guides.",
+      "publishedAt": "2026-01-15",
+      "updatedAt": "2026-06-15",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Welcome to the CrispCook Blog",
+      "seoDescription": "Learn what the CrispCook blog covers, from recipe math explainers to kitchen and nutrition guides.",
       "seoKeywords": ["cooktools blog", "kitchen guides", "nutrition guides"]
     }
   ]

@@ -40,7 +40,7 @@ export async function POST(request: NextRequest) {
       published: published || false,
       publishedAt: publishedAt || new Date().toISOString().split("T")[0],
       updatedAt: new Date().toISOString().split("T")[0],
-      author: author || "CookTools Editorial Team",
+      author: author || "CrispCook Editorial Team",
       seoTitle: seoTitle || title,
       seoDescription: seoDescription || excerpt || "",
       seoKeywords: seoKeywords || [],

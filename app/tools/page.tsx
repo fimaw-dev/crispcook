@@ -8,13 +8,13 @@ import { AdSlot } from "@/components/AdSlot";
 export const metadata: Metadata = {
   title: "All Cooking, Kitchen & Nutrition Calculators",
   description:
-    "Browse all 30 free CookTools calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
+    "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
   alternates: { canonical: "/tools" },
   openGraph: {
     type: "website",
     title: "All Cooking, Kitchen & Nutrition Calculators",
     description:
-      "Browse all 30 free CookTools calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
+      "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
     url: "/tools",
     images: [{ url: `${site.url}/opengraph-image` }],
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "All Cooking, Kitchen & Nutrition Calculators",
     description:
-      "Browse all 30 free CookTools calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
+      "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
     images: [`${site.url}/opengraph-image`],
   },
 };
@@ -33,7 +33,7 @@ export default function ToolsPage() {
     "@type": "ItemList",
     name: "All Cooking, Kitchen & Nutrition Calculators",
     description:
-      "Browse all CookTools calculators and converters for cooking, baking, kitchen planning and nutrition.",
+      "Browse all CrispCook calculators and converters for cooking, baking, kitchen planning and nutrition.",
     itemListElement: tools.map((tool, index) => ({
       "@type": "ListItem",
       position: index + 1,

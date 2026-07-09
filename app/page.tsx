@@ -113,7 +113,7 @@ export default function Home() {
       <section className="bg-ink-50 py-16">
         <div className="container-page">
           <div className="mx-auto max-w-2xl text-center">
-            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">Why home cooks love CookTools</h2>
+            <h2 className="text-2xl font-bold tracking-tight text-ink-900 sm:text-3xl">Why home cooks love CrispCook</h2>
             <p className="mt-3 text-ink-500">Built for accuracy, speed and everyday usefulness.</p>
           </div>
           <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">

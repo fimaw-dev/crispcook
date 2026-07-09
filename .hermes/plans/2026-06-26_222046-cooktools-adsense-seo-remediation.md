@@ -1,8 +1,8 @@
-# CookTools AdSense + SEO Remediation Plan
+# CrispCook AdSense + SEO Remediation Plan
 
 > **For Hermes:** Use subagent-driven-development skill to implement this plan task-by-task.
 
-**Goal:** Bring CookTools to a stronger AdSense- and search-ready state by tightening trust signals, removing any weak schema assumptions, and improving editorial depth where the site can look thin or generic.
+**Goal:** Bring CrispCook (formerly CookTools) to a stronger AdSense- and search-ready state by tightening trust signals, removing any weak schema assumptions, and improving editorial depth where the site can look thin or generic.
 
 **Architecture:** Keep the existing static App Router structure, but make the public-facing content more credible and less placeholder-like. Preserve the current SEO primitives already in place, then refine the copy, metadata, and structured data so every page can justify its existence to both users and search engines.
 

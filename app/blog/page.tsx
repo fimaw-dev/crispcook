@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getBlogData } from "@/lib/cms";
 
-const title = "CookTools Blog";
+const title = "CrispCook Blog";
 const description = "Articles, explainers, and practical guides for cooking, kitchen workflow, and nutrition topics.";
 
 export const metadata: Metadata = {
@@ -30,7 +30,7 @@ export default async function BlogIndexPage() {
   return (
     <div className="container-page py-10">
       <header className="mx-auto max-w-3xl text-center">
-        <h1 className="text-4xl font-bold tracking-tight text-ink-900">CookTools Blog</h1>
+        <h1 className="text-4xl font-bold tracking-tight text-ink-900">CrispCook Blog</h1>
         <p className="mt-4 text-lg leading-relaxed text-ink-600">
           Practical articles that explain kitchen math, recipe planning, nutrition formulas, and the reasoning behind the
           tools on this site.
