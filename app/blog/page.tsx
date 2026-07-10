@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getBlogData } from "@/lib/cms";
+import { AdSlot } from "@/components/AdSlot";
+import { site } from "@/lib/site";
 
 const title = "CrispCook Blog";
 const description = "Articles, explainers, and practical guides for cooking, kitchen workflow, and nutrition topics.";
@@ -45,6 +47,9 @@ export default async function BlogIndexPage() {
           </div>
         ))}
       </section>
+
+      {/* Ad slot inside the blog index */}
+      <AdSlot slot={site.ads.categoryBannerSlot} />
 
       <section className="mt-12 grid gap-6">
         {posts.map((post) => (

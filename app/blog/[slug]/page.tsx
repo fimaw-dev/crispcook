@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getBlogData, getPublishedPostBySlug } from "@/lib/cms";
 import { parseSimpleMarkdown } from "@/lib/markdown";
+import { AdSlot } from "@/components/AdSlot";
+import { site } from "@/lib/site";
 
 export async function generateStaticParams() {
   const data = await getBlogData();
@@ -58,10 +60,17 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             <span>Updated {post.updatedAt}</span>
           </div>
         </header>
+
+        {/* Dynamic Ad Placement in single post */}
+        <AdSlot slot={site.ads.toolInlineSlot} />
+
         <div
           className="prose-tool mt-8 max-w-none"
           dangerouslySetInnerHTML={{ __html: html }}
         />
+
+        {/* Bottom Ad Slot in single post */}
+        <AdSlot slot={site.ads.toolSidebarSlot} />
       </div>
     </article>
   );

@@ -1,23 +1,66 @@
 import { createHash } from "crypto";
 import { cookies } from "next/headers";
+import { promises as fs, readFileSync } from "fs";
+import * as path from "path";
 
 const cookieName = "cooktools-admin-session";
+const adminPath = path.join(process.cwd(), "content", "admin.json");
 
-function getAdminPassword() {
-  return process.env.ADMIN_PASSWORD || "admin123";
+export interface AdminCredentials {
+  username: string;
+  email: string;
+  passwordHash: string;
 }
 
-function hashValue(value: string) {
+// Synchronous fallback for layout/non-async usages if needed, but we'll prioritize async
+function getAdminCredentialsSync(): AdminCredentials {
+  try {
+    const data = readFileSync(adminPath, "utf-8");
+    return JSON.parse(data) as AdminCredentials;
+  } catch {
+    return {
+      username: "admin",
+      email: "hello@crispcook.com",
+      passwordHash: hashValue(process.env.ADMIN_PASSWORD || "admin123"),
+    };
+  }
+}
+
+export async function getAdminCredentials(): Promise<AdminCredentials> {
+  try {
+    const data = await fs.readFile(adminPath, "utf-8");
+    return JSON.parse(data) as AdminCredentials;
+  } catch {
+    return {
+      username: "admin",
+      email: "hello@crispcook.com",
+      passwordHash: hashValue(process.env.ADMIN_PASSWORD || "admin123"),
+    };
+  }
+}
+
+export async function saveAdminCredentials(creds: AdminCredentials): Promise<void> {
+  await fs.mkdir(path.dirname(adminPath), { recursive: true });
+  await fs.writeFile(adminPath, JSON.stringify(creds, null, 2), "utf-8");
+}
+
+export function hashValue(value: string) {
   return createHash("sha256").update(value).digest("hex");
 }
 
-export function isValidAdminPassword(password: string) {
-  return password === getAdminPassword();
+export async function isValidAdminLogin(password: string, username?: string) {
+  const creds = await getAdminCredentials();
+  if (username && username.trim().toLowerCase() !== creds.username.trim().toLowerCase()) {
+    return false;
+  }
+  const hashed = hashValue(password);
+  return hashed === creds.passwordHash;
 }
 
 export async function setAdminSession() {
+  const creds = await getAdminCredentials();
   const store = await cookies();
-  store.set(cookieName, hashValue(getAdminPassword()), {
+  store.set(cookieName, hashValue(creds.username + ":" + creds.passwordHash), {
     httpOnly: true,
     sameSite: "lax",
     secure: process.env.NODE_ENV === "production",
@@ -35,5 +78,7 @@ export async function isAdminAuthenticated() {
   const store = await cookies();
   const session = store.get(cookieName)?.value;
   if (!session) return false;
-  return session === hashValue(getAdminPassword());
+  const creds = await getAdminCredentials();
+  return session === hashValue(creds.username + ":" + creds.passwordHash);
 }
+

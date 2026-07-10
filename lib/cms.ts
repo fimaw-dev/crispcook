@@ -5,11 +5,19 @@ import slugify from "slugify";
 const contentDir = path.join(process.cwd(), "content");
 const settingsPath = path.join(contentDir, "settings.json");
 const blogPath = path.join(contentDir, "blog.json");
+const pagesPath = path.join(contentDir, "pages.json");
 const dataDir = path.join(process.cwd(), "data");
 const uploadsPath = path.join(dataDir, "uploads.json");
 const uploadsDir = path.join(process.cwd(), "public", "uploads");
 
 // ─── Interfaces ──────────────────────────────────────────────────────────
+
+export interface StaticPage {
+  title: string;
+  subtitle: string;
+  updatedAt: string;
+  content: string;
+}
 
 export interface SiteSettings {
   siteName: string;
@@ -46,6 +54,7 @@ export interface BlogCategory {
   name: string;
   slug: string;
   description: string;
+  parentId?: string | null;
 }
 
 export interface BlogPost {
@@ -255,6 +264,18 @@ export async function getBlogData(): Promise<BlogData> {
 export async function saveBlogData(data: BlogData): Promise<BlogData> {
   await ensureDir(contentDir);
   await writeJsonFile(blogPath, data);
+  return data;
+}
+
+// ─── Pages Data ──────────────────────────────────────────────────────────
+
+export async function getPagesData(): Promise<Record<string, StaticPage>> {
+  return readJsonFile<Record<string, StaticPage>>(pagesPath, {});
+}
+
+export async function savePagesData(data: Record<string, StaticPage>): Promise<Record<string, StaticPage>> {
+  await ensureDir(contentDir);
+  await writeJsonFile(pagesPath, data);
   return data;
 }
 
