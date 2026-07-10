@@ -8,6 +8,7 @@ import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { AdSlot } from "@/components/AdSlot";
 import { PrintButton } from "@/components/PrintButton";
+import { FavoriteButton } from "@/components/FavoriteButton";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -94,7 +95,10 @@ export default async function ToolPage({ params }: Props) {
             {category.icon} {category.name}
           </span>
         </div>
-        <h1 className="mt-4 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">{tool.name}</h1>
+        <div className="mt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <h1 className="text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">{tool.name}</h1>
+          <FavoriteButton slug={tool.slug} />
+        </div>
         <p className="mt-3 text-lg leading-relaxed text-ink-600">{tool.intro}</p>
         <PrintButton />
       </header>
