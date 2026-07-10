@@ -21,9 +21,13 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-ink-100 bg-white/85 backdrop-blur supports-[backdrop-filter]:bg-white/70">
       <div className="container-page flex h-16 items-center justify-between gap-4">
         <Link href="/" className="flex items-center gap-2 font-bold text-ink-900" onClick={() => setOpen(false)}>
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-lg text-white shadow-sm">
-            🍳
-          </span>
+          {site.logoUrl ? (
+            <img src={site.logoUrl} alt={site.name} className="h-9 w-9 object-contain" />
+          ) : (
+            <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-lg text-white shadow-sm">
+              {site.logoText || "🍳"}
+            </span>
+          )}
           <span className="text-lg tracking-tight">
             {site.name}
           </span>

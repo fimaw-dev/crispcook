@@ -21,7 +21,13 @@ export function Footer() {
       <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <Link href="/" className="flex items-center gap-2 font-bold text-ink-900">
-            <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-lg text-white">🍳</span>
+            {site.logoUrl ? (
+              <img src={site.logoUrl} alt={site.name} className="h-9 w-9 object-contain" />
+            ) : (
+              <span className="grid h-9 w-9 place-items-center rounded-xl bg-brand-600 text-lg text-white">
+                {site.logoText || "🍳"}
+              </span>
+            )}
             <span className="text-lg">{site.name}</span>
           </Link>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-ink-500">
