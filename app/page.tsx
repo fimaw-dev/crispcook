@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { site } from "@/lib/site";
 import { categories, featuredTools, toolsByCategory, tools } from "@/lib/tools";
 import { ToolCard } from "@/components/ToolCard";
 import { AdSlot } from "@/components/AdSlot";
@@ -106,7 +107,7 @@ export default function Home() {
       </section>
 
       <div className="container-page">
-        <AdSlot />
+        <AdSlot slot={site.ads?.homepageBannerSlot} />
       </div>
 
       {/* Value props */}

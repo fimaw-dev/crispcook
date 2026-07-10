@@ -55,7 +55,7 @@ export default function ToolsPage() {
       <div className="mt-8">
         <ToolsBrowser tools={tools} categories={categories} />
       </div>
-      <AdSlot />
+      <AdSlot slot={site.ads?.toolsIndexSlot} />
     </div>
   );
 }
