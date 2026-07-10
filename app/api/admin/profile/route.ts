@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { isAdminAuthenticated, getAdminCredentials, saveAdminCredentials, hashValue } from "@/lib/admin-auth";
+import { isAdminAuthenticated, getAdminCredentials, saveAdminCredentials, hashValue, setAdminSession } from "@/lib/admin-auth";
 
 export async function GET() {
   if (!(await isAdminAuthenticated())) {
@@ -53,6 +53,7 @@ export async function POST(request: Request) {
     }
 
     await saveAdminCredentials(updatedCreds);
+    await setAdminSession();
     return NextResponse.json({ ok: true, message: "Profile updated successfully" });
 
   } catch (error: any) {
