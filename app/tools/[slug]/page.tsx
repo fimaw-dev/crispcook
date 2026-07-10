@@ -7,6 +7,7 @@ import { ToolRenderer } from "@/components/tools/registry";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Faq } from "@/components/Faq";
 import { AdSlot } from "@/components/AdSlot";
+import { PrintButton } from "@/components/PrintButton";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -95,6 +96,7 @@ export default async function ToolPage({ params }: Props) {
         </div>
         <h1 className="mt-4 text-3xl font-bold tracking-tight text-ink-900 sm:text-4xl">{tool.name}</h1>
         <p className="mt-3 text-lg leading-relaxed text-ink-600">{tool.intro}</p>
+        <PrintButton />
       </header>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[minmax(0,1fr)_300px]">
@@ -104,7 +106,7 @@ export default async function ToolPage({ params }: Props) {
             <ToolRenderer slug={tool.slug} />
           </section>
 
-          <AdSlot className="lg:hidden" />
+          <AdSlot slot={site.ads?.toolInlineSlot} className="lg:hidden" />
 
           {/* Editorial content for depth + SEO + AdSense content requirements */}
           <div className="prose-tool mt-8 max-w-none">
@@ -130,7 +132,7 @@ export default async function ToolPage({ params }: Props) {
           </div>
           <Faq items={tool.faqs} />
 
-          <AdSlot />
+          <AdSlot slot={site.ads?.toolSidebarSlot} />
         </div>
 
         {/* Sidebar */}
@@ -148,7 +150,7 @@ export default async function ToolPage({ params }: Props) {
               ))}
             </ul>
           </div>
-          <AdSlot className="hidden lg:block" format="vertical" />
+          <AdSlot slot={site.ads?.toolSidebarSlot} className="hidden lg:block" format="vertical" />
         </aside>
       </div>
     </article>

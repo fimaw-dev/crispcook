@@ -5,6 +5,7 @@ import { getBlogData, getPublishedPostBySlug } from "@/lib/cms";
 import { parseSimpleMarkdown } from "@/lib/markdown";
 import { AdSlot } from "@/components/AdSlot";
 import { site } from "@/lib/site";
+import { PrintButton } from "@/components/PrintButton";
 
 export async function generateStaticParams() {
   const data = await getBlogData();
@@ -55,9 +56,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <p className="text-sm text-ink-500">{post.category}</p>
           <h1 className="mt-2 text-4xl font-bold tracking-tight text-ink-900">{post.title}</h1>
           <p className="mt-4 text-lg leading-relaxed text-ink-600">{post.excerpt}</p>
-          <div className="mt-4 flex flex-wrap gap-3 text-sm text-ink-500">
-            <span>By {post.author}</span>
-            <span>Updated {post.updatedAt}</span>
+          <div className="mt-4 flex items-center justify-between">
+            <div className="flex flex-wrap gap-3 text-sm text-ink-500">
+              <span>By {post.author}</span>
+              <span>Updated {post.updatedAt}</span>
+            </div>
+            <PrintButton />
           </div>
         </header>
 

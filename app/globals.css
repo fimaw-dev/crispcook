@@ -119,3 +119,17 @@ body {
   outline: 2px solid var(--color-brand-500);
   outline-offset: 2px;
 }
+
+@media print {
+  header, footer, aside, .no-print, nav, iframe, ins.adsbygoogle {
+    display: none !important;
+  }
+  body, main {
+    background: white !important;
+    color: black !important;
+  }
+  a {
+    text-decoration: none !important;
+    color: black !important;
+  }
+}
