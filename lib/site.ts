@@ -5,7 +5,15 @@ function getDynamicSettings(): SiteSettings {
     try {
       const fs = require("fs");
       const path = require("path");
-      const data = fs.readFileSync(path.join(process.cwd(), "content", "settings.json"), "utf-8");
+      const filePath = path.join(process.cwd(), "content", "settings.json");
+      if (!fs.existsSync(filePath)) {
+        const defaultPath = path.join(process.cwd(), "content-default", "settings.json");
+        if (fs.existsSync(defaultPath)) {
+          fs.mkdirSync(path.dirname(filePath), { recursive: true });
+          fs.copyFileSync(defaultPath, filePath);
+        }
+      }
+      const data = fs.readFileSync(filePath, "utf-8");
       return JSON.parse(data) as SiteSettings;
     } catch {
       return require("@/content/settings.json");

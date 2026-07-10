@@ -130,6 +130,16 @@ async function ensureDir(dirPath: string) {
 
 async function readJsonFile<T>(filePath: string, defaultValue: T): Promise<T> {
   try {
+    const exists = await fs.access(filePath).then(() => true).catch(() => false);
+    if (!exists) {
+      const fileName = path.basename(filePath);
+      const defaultPath = path.join(process.cwd(), "content-default", fileName);
+      const defaultExists = await fs.access(defaultPath).then(() => true).catch(() => false);
+      if (defaultExists) {
+        await fs.mkdir(path.dirname(filePath), { recursive: true });
+        await fs.copyFile(defaultPath, filePath);
+      }
+    }
     const data = await fs.readFile(filePath, "utf-8");
     return JSON.parse(data) as T;
   } catch {

@@ -1,0 +1,309 @@
+{
+  "categories": [
+    {
+      "id": "guides",
+      "name": "Guides",
+      "slug": "guides",
+      "description": "Practical how-to articles, explainers, and kitchen planning guides."
+    },
+    {
+      "id": "nutrition",
+      "name": "Nutrition",
+      "slug": "nutrition",
+      "description": "Nutrition explainers, formula walkthroughs, and healthy eating reference content."
+    }
+  ],
+  "posts": [
+    {
+      "id": "welcome-to-cooktools-blog",
+      "slug": "welcome-to-cooktools-blog",
+      "title": "Welcome to the CrispCook Blog",
+      "excerpt": "Why we built CrispCook and what you can expect from our cooking, kitchen, and nutrition content.",
+      "content": "## Welcome\n\nCrispCook started as a collection of fast, practical calculators for home cooks. This blog expands that idea with explainers, food-planning guides, and behind-the-tool articles that help readers understand the numbers they use.\n\n## What we publish\n\nWe focus on useful, evergreen content: recipe scaling advice, ingredient conversions, hydration and macro explainers, and kitchen workflow articles.\n\n## Our standard\n\nWe aim to keep articles specific, easy to verify, and clearly separated from medical or professional advice. When a topic is estimate-based, we say so directly.",
+      "category": "guides",
+      "tags": [
+        "welcome",
+        "cooking",
+        "nutrition"
+      ],
+      "published": true,
+      "publishedAt": "2026-01-15",
+      "updatedAt": "2026-06-15",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Welcome to the CrispCook Blog",
+      "seoDescription": "Learn what the CrispCook blog covers, from recipe math explainers to kitchen and nutrition guides.",
+      "seoKeywords": [
+        "cooktools blog",
+        "kitchen guides",
+        "nutrition guides"
+      ]
+    },
+    {
+      "id": "mastering-recipe-scaling",
+      "slug": "mastering-recipe-scaling",
+      "title": "Mastering Your Kitchen: A Comprehensive Guide to Recipe Scaling for Perfect Results",
+      "excerpt": "Unlock the full potential of your cooking with CrispCook's Recipe Scaling Calculator. Learn how to accurately adjust ingredients for any number of servings and achieve professional-level results without the guesswork.",
+      "content": "## Introduction: Elevate Your Culinary Skills with CrispCook's Recipe Scaling Calculator\n\nAre you tired of guessing when it comes to adjusting recipes? Whether you're cooking for a crowd, preparing a cozy meal for one, or simply want to experiment with different yields, precisely scaling recipes can be a daunting task. CrispCook's Recipe Scaling Calculator becomes your ultimate kitchen companion.\n\n### Why Accurate Recipe Scaling is Crucial for Every Home Cook\n\nPrecision is the heart of great cooking and baking. Incorrect adjustments can lead to bland flavors, inconsistent textures, or even wasted ingredients.\n\n### How CrispCook's Recipe Scaling Calculator Works: A Step-by-Step Guide\n\n1. Input Your Original Recipe Yield\n2. Specify Your Desired New Yield\n3. Enter Your Ingredients\n4. Get Instant Scaled Results\n\n### Advanced Tips & Tricks\n\n*   Prioritize Ratios: For baking, understanding the ratio of key ingredients is critical.\n*   Scale Gradually: When drastically scaling, consider doing it in stages.\n*   Consider Cooking Time Adjustments: Scaling might require adjusting cooking times.\n*   Use Precise Units for Baking: Always opt for weight measurements.\n\n### Common Mistakes to Avoid\n\n*   Ignoring Non-Scalable Ingredients: Be mindful of spices and leavening agents.\n*   Forgetting Oven Adjustments: Larger quantities might need longer cooking times.\n*   Not Testing New Recipes: Do a smaller test batch first.\n\n### Conclusion: Your Journey to Culinary Excellence Starts Here\n\nCrispCook's Recipe Scaling Calculator is more than just a tool; it is your partner in achieving culinary mastery.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** What is the primary benefit of using a recipe scaling calculator?\n    **A:** Achieving precise ingredient adjustments for any number of servings, ensuring consistent flavor and texture.\n2.  **Q:** Can I use this calculator for both cooking and baking?\n    **A:** Yes, absolutely. For baking, using weight measurements will yield more accurate results.\n3.  **Q:** Do I need to adjust cooking times after scaling?\n    **A:** Often, yes. Larger quantities might require longer cooking times.\n4.  **Q:** What if my recipe has ingredients like 1 clove garlic?\n    **A:** Use your culinary judgment. Scale them carefully and taste to adjust.\n5.  **Q:** Is the Recipe Scaler free to use?\n    **A:** Yes, like all tools on CrispCook, it is 100% free.\n",
+      "category": "guides",
+      "tags": [
+        "recipe scaling",
+        "cooking",
+        "baking",
+        "recipe adjustment",
+        "kitchen tools"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Mastering Your Kitchen: The Ultimate Recipe Scaler Guide for Perfect Portions",
+      "seoDescription": "Learn how to precisely adjust any recipe to your desired serving size with CrispCook's Recipe Scaler.",
+      "seoKeywords": [
+        "recipe scaler guide",
+        "scale recipes",
+        "adjust recipe quantities",
+        "cooking math",
+        "perfect portions"
+      ]
+    },
+    {
+      "id": "cooking-measurement-converter-guide",
+      "slug": "cooking-measurement-converter-guide",
+      "title": "From Cups to Grams: The Complete Cooking Measurement Conversion Guide",
+      "excerpt": "Master kitchen measurement conversions with CrispCook's Cooking Measurement Converter. Learn the difference between volume and weight, and why precision matters in every recipe.",
+      "content": "## Introduction: The Universal Language of Cooking Measurements\n\nHave you ever found an incredible recipe online, only to discover it uses unfamiliar measurements? A British recipe calls for grams, an American one uses cups, and a French pastry guide references milliliters. This measurement confusion is one of the most common frustrations for home cooks worldwide. CrispCook's **Cooking Measurement Converter** bridges this gap, allowing you to seamlessly switch between metric and imperial systems, ensuring every recipe is within your reach regardless of its origin.\n\n### Why Measurement Conversion Matters in the Kitchen\n\nPrecision in cooking is not just about following rules — it is about consistency, chemistry, and confidence. Here is why understanding measurement conversion is essential:\n\n*   **Recipe Integrity:** A recipe developed in one country relies on specific measurement standards. Converting accurately preserves the creator's intended outcome.\n*   **Baking Science:** Baking is a chemical reaction. Too much flour by even a few grams can make cookies crumbly or cakes dense. Precise conversions are non-negotiable.\n*   **International Cooking:** The best recipes come from all over the world. Being able to convert measurements unlocks a global library of culinary inspiration.\n*   **Scaling and Substituting:** When you need to adjust quantities or swap ingredients, understanding equivalent measurements gives you flexibility.\n\n### Understanding Volume vs. Weight: The Fundamental Difference\n\nThe most critical distinction in kitchen measurements is between volume and weight:\n\n**Volume Measurements** (cups, tablespoons, teaspoons, milliliters, fluid ounces) measure the space an ingredient occupies. They work well for liquids but are notoriously inconsistent for dry ingredients. A cup of loosely scooped flour weighs significantly less than a cup of packed flour.\n\n**Weight Measurements** (grams, ounces, pounds, kilograms) measure the actual mass of an ingredient. This is far more reliable because 100 grams of flour is always 100 grams, regardless of how it is scooped or packed.\n\n### Common Conversion Pitfalls and How to Avoid Them\n\nEven with a converter tool, certain mistakes can undermine your results:\n\n*   **Mixing Fluid and Dry Ounces:** A fluid ounce measures volume, while a dry ounce measures weight. They are not the same.\n*   **Assuming All Cups Are Equal:** A US cup (236.6 ml) differs from a metric cup (250 ml) and a UK imperial cup (284 ml).\n*   **Scooping Instead of Spooning:** When measuring flour by volume, scoop it lightly into the cup and level it off.\n*   **Ignoring Ingredient Density:** One cup of water (240g) is very different from one cup of flour (120g).\n\n### How to Use the CrispCook Measurement Converter Effectively\n\n1.  **Identify Your Starting Unit:** Know whether your recipe uses US cups, metric grams, or another system.\n2.  **Select Your Target Unit:** Choose the unit that matches your kitchen tools.\n3.  **Convert One Ingredient at a Time:** Focus on accuracy for each ingredient.\n4.  **Prioritize Weight for Baking:** Whenever a baking recipe allows, convert to grams.\n5.  **Keep a Reference Chart:** After converting frequently used ingredients, note the results for future reference.\n\n### Conclusion: Confidence Through Precision\n\nThe Cooking Measurement Converter is more than a convenience tool — it is your gateway to exploring recipes from any cuisine, any country, and any tradition. By understanding the principles behind measurement conversion and using the right tools, you eliminate one of the biggest sources of kitchen frustration.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** Why are my baked goods inconsistent when I use cups?\n    **A:** Cups measure volume, which varies based on how ingredients are scooped and packed. Switching to weight measurements (grams) eliminates this variability.\n2.  **Q:** Can I convert any ingredient from cups to grams?\n    **A:** Yes, but the conversion factor depends on the ingredient's density. One cup of flour (120g) differs from one cup of sugar (200g).\n3.  **Q:** What is the difference between a US cup and a metric cup?\n    **A:** A US cup is 236.6 ml, while a metric cup is 250 ml. Always check which system your recipe uses.\n4.  **Q:** Should I buy a kitchen scale for cooking?\n    **A:** Absolutely. A digital kitchen scale is one of the most valuable investments for any home cook, especially bakers.\n5.  **Q:** How do I convert oven temperatures between Fahrenheit and Celsius?\n    **A:** Use the formula: C = (F - 32) x 5/9, or use CrispCook's dedicated Oven Temperature Converter tool.\n",
+      "category": "guides",
+      "tags": [
+        "measurement conversion",
+        "cups to grams",
+        "cooking units",
+        "baking precision"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Cooking Measurement Conversion Guide: Cups to Grams Made Easy",
+      "seoDescription": "Learn how to convert cooking measurements accurately between cups, grams, and metric units. Understand volume vs. weight and why precision matters in baking.",
+      "seoKeywords": [
+        "cooking measurement converter",
+        "cups to grams",
+        "metric to imperial cooking",
+        "baking measurements"
+      ]
+    },
+    {
+      "id": "calorie-calculator-complete-guide",
+      "slug": "calorie-calculator-complete-guide",
+      "title": "Understanding Your Daily Calorie Needs: The Complete TDEE Guide",
+      "excerpt": "Discover how to calculate your Total Daily Energy Expenditure (TDEE) with precision. Learn what your body truly needs and how to use this knowledge to reach your health goals.",
+      "content": "## Introduction: The Foundation of Every Nutrition Plan\n\nWhether your goal is to lose weight, build muscle, or maintain your current physique, understanding your daily calorie needs is the single most important number you need to know. CrispCook's **Calorie Calculator (TDEE)** takes the guesswork out of this critical metric, giving you a scientifically-based estimate tailored to your unique characteristics.\n\n### What Is TDEE and Why Does It Matter?\n\nTDEE stands for **Total Daily Energy Expenditure**. It represents the total number of calories your body burns in a 24-hour period. Understanding TDEE is the cornerstone of any effective nutrition strategy:\n\n*   **Weight Loss:** Consuming fewer calories than your TDEE creates a caloric deficit, forcing your body to use stored fat for energy.\n*   **Weight Maintenance:** Eating roughly equal to your TDEE keeps your weight stable.\n*   **Muscle Gain:** Eating slightly above your TDEE provides the extra energy needed to build new muscle tissue.\n\n### How the CrispCook Calorie Calculator Works\n\nOur calculator uses the **Mifflin-St Jeor Equation**, widely considered the most accurate formula for estimating Basal Metabolic Rate (BMR). Here is what goes into the calculation:\n\n1.  **Basal Metabolic Rate (BMR):** This is the energy your body needs at complete rest. It accounts for about 60-70% of your TDEE.\n2.  **Activity Multiplier:** Your BMR is multiplied by an activity factor based on your lifestyle:\n    *   **Sedentary (1.2):** Little to no exercise, desk job.\n    *   **Lightly Active (1.375):** Light exercise 1-3 days per week.\n    *   **Moderately Active (1.55):** Moderate exercise 3-5 days per week.\n    *   **Very Active (1.725):** Hard exercise 6-7 days per week.\n    *   **Extra Active (1.9):** Very hard exercise, physical job, or training twice a day.\n3.  **Goal-Based Targets:** The calculator also provides recommended calorie targets for weight loss and weight gain.\n\n### Factors That Affect Your Calorie Needs\n\nSeveral factors influence your TDEE:\n\n*   **Body Weight and Composition:** Heavier individuals and those with more muscle mass burn more calories, even at rest.\n*   **Age:** Metabolism naturally slows with age, primarily due to muscle loss.\n*   **Sex:** Men generally have more muscle mass and less body fat than women of the same weight.\n*   **Height:** Taller individuals have more body surface area and typically more muscle mass.\n*   **Hormonal Factors:** Thyroid conditions, pregnancy, and certain medications can significantly alter metabolism.\n\n### How to Use Your TDEE Results Effectively\n\n1.  **Track Your Intake:** Use a food tracking app to monitor your calorie consumption for at least 1-2 weeks.\n2.  **Be Honest About Activity Level:** Most people overestimate their activity.\n3.  **Adjust Based on Real Results:** After 2-3 weeks, compare your actual weight trend to your expected outcome.\n4.  **Focus on Food Quality:** While calories matter most for weight management, food quality affects satiety, energy, and health.\n5.  **Recalculate Periodically:** As your weight changes, so does your TDEE. Recalculate every 4-6 weeks.\n\n### Important Health Disclaimer\n\nThe CrispCook Calorie Calculator provides estimates for general informational purposes only. It is not a medical device and should not replace professional medical or nutritional advice.\n\n### Conclusion: Knowledge Is Power\n\nUnderstanding your TDEE transforms nutrition from a guessing game into a science. With CrispCook's Calorie Calculator, you have a reliable starting point for any health or fitness goal.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** How accurate is the Mifflin-St Jeor equation?\n    **A:** It is considered one of the most accurate BMR formulas available, with an error margin of about 10%.\n2.  **Q:** Should I eat back the calories I burn from exercise?\n    **A:** Your TDEE already accounts for exercise through the activity multiplier.\n3.  **Q:** Why does my fitness tracker give me a different number?\n    **A:** Different tools use different formulas and data sources. Treat any TDEE estimate as a starting point.\n4.  **Q:** Is it safe to eat below my BMR?\n    **A:** Eating consistently below your BMR is generally not recommended without medical supervision.\n5.  **Q:** How often should I recalculate my TDEE?\n    **A:** Recalculate every 4-6 weeks, or whenever your weight changes by more than 2-3 kg.\n",
+      "category": "nutrition",
+      "tags": [
+        "calorie calculator",
+        "TDEE",
+        "weight loss",
+        "nutrition",
+        "metabolism"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "TDEE Calorie Calculator Guide: Understand Your Daily Energy Needs",
+      "seoDescription": "Learn how to calculate your Total Daily Energy Expenditure (TDEE) accurately. Discover what your body needs to lose, maintain, or gain weight with science-based guidance.",
+      "seoKeywords": [
+        "calorie calculator",
+        "TDEE calculator",
+        "daily calorie needs",
+        "maintenance calories",
+        "BMR calculator"
+      ]
+    },
+    {
+      "id": "macro-calculator-guide-balanced-nutrition",
+      "slug": "macro-calculator-guide-balanced-nutrition",
+      "title": "Macros Made Simple: How to Balance Protein, Carbs, and Fat for Your Goals",
+      "excerpt": "Move beyond calorie counting. Learn how to calculate and balance your macronutrients to optimize body composition, energy, and performance with CrispCook's Macro Calculator.",
+      "content": "## Introduction: Beyond Calories — The Power of Macronutrients\n\nCounting calories is a great starting point, but if you want to transform your body composition — build muscle, lose fat, improve athletic performance — you need to go a step further and track your **macronutrients (macros)**. Macros are the three main building blocks of your diet: protein, carbohydrates, and fat. CrispCook's **Macro Calculator** takes the complexity out of this process.\n\n### What Are Macronutrients and Why Do They Matter?\n\n**Protein (4 calories per gram):** The building block of muscle, skin, enzymes, and hormones. Adequate protein preserves muscle during weight loss, supports recovery after exercise, and keeps you feeling full and satisfied.\n\n**Carbohydrates (4 calories per gram):** Your body's preferred energy source, especially for high-intensity exercise and brain function. Quality matters enormously — whole grains, fruits, and vegetables provide sustained energy and fiber.\n\n**Fat (9 calories per gram):** Essential for hormone production, nutrient absorption, cell membrane health, and providing long-lasting energy. Healthy fats from sources like olive oil, avocados, nuts, and fatty fish are crucial for overall health.\n\n### Why Macro Ratios Matter More Than Total Calories\n\nImagine two diets, both set at 2,000 calories per day. Despite having the same calorie total, different macro distributions produce dramatically different results. A balanced diet with adequate protein, complex carbs, and healthy fats will keep you fuller, preserve more muscle, provide steadier energy, and deliver better overall health outcomes.\n\n### How CrispCook's Macro Calculator Works\n\n1.  **Start with Your Calorie Target:** Enter your TDEE or specific calorie goal.\n2.  **Choose a Macro Split:** The calculator offers preset ratios:\n    *   **Balanced (30/40/30):** A great starting point for most people.\n    *   **High Protein (40/30/30):** Ideal for muscle building and fat loss.\n    *   **Low Carb (35/20/45):** Higher fat, lower carb approach.\n3.  **Get Your Gram Targets:** The calculator instantly converts the percentage split into grams.\n\n### Recommended Macro Targets for Different Goals\n\n**For Fat Loss:**\n*   **Protein:** 1.6-2.2g per kg of body weight\n*   **Fat:** 20-30% of total calories\n*   **Carbs:** The remainder of your calories\n\n**For Muscle Gain:**\n*   **Protein:** 1.6-2.2g per kg of body weight\n*   **Fat:** 20-30% of total calories\n*   **Carbs:** The remainder (higher amount to fuel training)\n\n**For Maintenance:**\n*   **Protein:** 1.2-1.6g per kg of body weight\n*   **Fat:** 25-35% of total calories\n*   **Carbs:** The remainder\n\n### How to Track Your Macros Effectively\n\n1.  **Use a Food Tracking App:** Apps like MyFitnessPal, Cronometer, or MacroFactor make tracking easy.\n2.  **Prioritize Protein First:** Hit your protein target every day.\n3.  **Plan Your Meals:** Pre-plan your meals to hit your macro targets.\n4.  **Learn to Read Labels:** Understand serving sizes and macro content.\n5.  **Be Consistent, Not Perfect:** Hitting your macros within 5-10 grams is excellent consistency.\n\n### Health Disclaimer\n\nMacro recommendations are for general informational and educational purposes. Individuals with medical conditions should consult a registered dietitian.\n\n### Conclusion: Take Control of Your Nutrition\n\nTracking macros is one of the most effective ways to take control of your body composition and performance.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** Do I need to track macros forever?\n    **A:** No. Most people track strictly for 4-8 weeks to learn portion sizes.\n2.  **Q:** What is the best macro ratio for weight loss?\n    **A:** A good starting point is 30-40% protein, 30-40% carbs, and 20-30% fat with a moderate calorie deficit.\n3.  **Q:** Can I build muscle and lose fat at the same time?\n    **A:** Yes, particularly if you are a beginner or have a higher body fat percentage.\n4.  **Q:** Are all calories equal when it comes to macros?\n    **A:** For weight management, a calorie is a calorie. But for body composition and health, the source matters.\n5.  **Q:** How much protein is too much?\n    **A:** For healthy individuals, up to 2.5-3g per kg of body weight is generally safe.\n",
+      "category": "nutrition",
+      "tags": [
+        "macro calculator",
+        "macronutrients",
+        "protein carbs fat",
+        "nutrition tracking"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Macro Calculator Guide: Balance Protein, Carbs, and Fat for Your Goals",
+      "seoDescription": "Learn how to calculate and balance your macronutrients for fat loss, muscle gain, or maintenance. Understand protein, carbs, and fat ratios with our complete guide.",
+      "seoKeywords": [
+        "macro calculator",
+        "macronutrient ratios",
+        "protein carbs fat",
+        "balanced diet",
+        "nutrition tracking"
+      ]
+    },
+    {
+      "id": "oven-temperature-conversion-guide",
+      "slug": "oven-temperature-conversion-guide",
+      "title": "Oven Temperature Conversion: Never Ruin a Recipe Again",
+      "excerpt": "Decode oven temperature settings across Fahrenheit, Celsius, gas marks, and fan-assisted ovens. A complete guide to ensuring your baked goods come out perfectly every time.",
+      "content": "## Introduction: The Hidden Cause of Baking Failures\n\nYou found the perfect recipe. You measured everything precisely. Yet your cake burned, your bread is doughy inside, or your cookies spread too thin. In many cases, the culprit is an incorrect oven temperature. CrispCook's **Oven Temperature Converter** makes temperature conversion effortless.\n\n### The Four Temperature Systems You Need to Know\n\n1.  **Fahrenheit (F):** Standard in the United States. Common baking range: 325F to 450F.\n2.  **Celsius (C):** Used in most of the world. Common baking range: 160C to 230C.\n3.  **Gas Mark:** A British system using numbers (Gas Mark 1 through 9).\n4.  **Fan/Convection Ovens:** Many modern ovens have a fan that circulates hot air.\n\n### The Critical Fan Oven Rule\n\nIf a recipe says 180C conventional oven, and you have a fan-assisted oven, you generally need to **reduce the temperature by 20C (about 25F)**. Why? Fan ovens circulate hot air rapidly, transferring heat more efficiently.\n\n### Common Baking Temperature Reference\n\n*   Very slow (meringues): 250F / 120C / Gas Mark 1/2 / Fan 100C\n*   Slow (rich fruit cakes): 300F / 150C / Gas Mark 2 / Fan 130C\n*   Moderate (cookies, scones): 350F / 180C / Gas Mark 4 / Fan 160C\n*   Moderate-hot (bread, cakes): 375F / 190C / Gas Mark 5 / Fan 170C\n*   Hot (roasting, pizza): 425F / 220C / Gas Mark 7 / Fan 200C\n*   Very hot (bread crust): 450F / 230C / Gas Mark 8 / Fan 210C\n\n### Factors Beyond Temperature: What Else Affects Baking\n\n*   **Oven Calibration:** Home ovens are notoriously inaccurate. Invest in an oven thermometer.\n*   **Rack Position:** The middle rack is generally best for even baking.\n*   **Preheating:** Always fully preheat your oven.\n*   **Opening the Door:** Every time you open the oven door, the temperature drops significantly.\n\n### Common Temperature Conversion Mistakes\n\n*   **Forgetting the Fan Adjustment:** Always reduce by 20C when converting from conventional to fan.\n*   **Confusing Gas Mark Numbers:** Use the converter tool.\n*   **Assuming Your Oven Is Accurate:** Use an oven thermometer to verify.\n*   **Ignoring Preheat Time:** Wait an additional 10-15 minutes for full thermal stability.\n\n### Conclusion: Precision Baking Starts with Temperature\n\nTemperature conversion may seem like a minor detail, but it is often the difference between a perfect bake and a disappointing one.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** How much should I reduce the temperature for a fan oven?\n    **A:** Generally, reduce the conventional oven temperature by 20C (approximately 25F).\n2.  **Q:** My oven runs hot. What should I do?\n    **A:** Reduce the set temperature by the known offset. An oven thermometer is the best investment.\n3.  **Q:** Can I convert gas marks to Celsius?\n    **A:** Yes. Use the CrispCook Oven Temperature Converter tool for instant accuracy.\n4.  **Q:** Why do my baked goods brown too quickly but are raw inside?\n    **A:** The oven temperature is likely too high. Try lowering it by 25F (15C).\n5.  **Q:** Is it better to bake with conventional or fan settings?\n    **A:** Both work well. Fan ovens cook more evenly and slightly faster.\n",
+      "category": "guides",
+      "tags": [
+        "oven temperature",
+        "fahrenheit to celsius",
+        "gas mark",
+        "fan oven",
+        "baking tips"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Oven Temperature Conversion Guide: Fahrenheit, Celsius, Gas Marks Explained",
+      "seoDescription": "Never ruin a recipe due to temperature confusion again. Learn to convert oven temperatures between Fahrenheit, Celsius, gas marks, and fan ovens with our complete guide.",
+      "seoKeywords": [
+        "oven temperature converter",
+        "fahrenheit to celsius oven",
+        "gas mark conversion",
+        "fan oven temperature"
+      ]
+    },
+    {
+      "id": "bmi-calculator-understanding-guide",
+      "slug": "bmi-calculator-understanding-guide",
+      "title": "BMI Calculator: Understanding Your Body Mass Index and What It Means",
+      "excerpt": "Learn how to interpret your BMI accurately, what it does and does not tell you about your health, and how to use it as one tool in your wellness journey.",
+      "content": "## Introduction: Making Sense of the Numbers\n\nBody Mass Index (BMI) is one of the most widely used health screening tools in the world, yet it is also one of the most misunderstood. CrispCook's **BMI Calculator** provides instant, accurate results, and this guide will help you interpret them correctly.\n\n### What Is BMI and How Is It Calculated?\n\nBMI is a simple numerical value derived from your height and weight. The formula is straightforward:\n\n**BMI = weight (kg) / height (m)^2**\n\nThe result places you into one of four standard categories:\n\n*   **Under 18.5:** Underweight\n*   **18.5 to 24.9:** Normal/Healthy Weight\n*   **25.0 to 29.9:** Overweight\n*   **30.0 and above:** Obese\n\n### What BMI Does Well\n\n*   **Population-Level Health Trends:** BMI correlates strongly with rates of cardiovascular disease, diabetes, and certain cancers.\n*   **Quick Initial Screening:** It provides an instant snapshot that can prompt further investigation.\n*   **Tracking Changes Over Time:** Useful for tracking weight trends over months and years.\n*   **Accessibility:** Anyone with a scale and measuring tape can calculate it.\n\n### The Critical Limitations of BMI\n\n*   **It Cannot Distinguish Muscle from Fat:** A heavily muscled athlete may have a BMI in the 'overweight' range with very low body fat.\n*   **It Ignores Fat Distribution:** Visceral fat (around organs) is far more dangerous than subcutaneous fat.\n*   **It Does Not Account for Age or Sex:** Older adults lose muscle mass; women naturally carry more body fat.\n*   **It Ignores Overall Fitness:** Cardiorespiratory fitness is a stronger predictor of health outcomes than BMI.\n\n### How to Use BMI as Part of a Broader Health Assessment\n\n1.  **Waist Circumference:** Measure at the belly button. For men over 40 inches or women over 35 inches indicates increased risk.\n2.  **Body Fat Percentage:** Use CrispCook's Body Fat Calculator.\n3.  **Blood Pressure, Cholesterol, Blood Sugar:** These medical markers provide direct insight.\n4.  **Fitness Level:** Functional fitness is a powerful health indicator.\n\n### Important Health Disclaimer\n\nBMI is a screening tool, not a diagnostic instrument. Always consult a qualified healthcare professional for personalized health assessments.\n\n### Conclusion: One Metric Among Many\n\nBMI is a useful starting point, but it is not the whole story.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** Is BMI accurate for athletes?\n    **A:** BMI overestimates body fat in muscular individuals. Body fat percentage is better for athletes.\n2.  **Q:** What is a healthy BMI range?\n    **A:** For most adults, 18.5 to 24.9 is considered healthy.\n3.  **Q:** Can BMI tell me if I am healthy?\n    **A:** Not definitively. It is a screening tool that flags potential risk.\n4.  **Q:** Should I worry if my BMI is slightly above 25?\n    **A:** If you are active and healthy, a slightly elevated BMI may not be a concern.\n5.  **Q:** Why is my BMI different on different calculators?\n    **A:** Minor differences arise from rounding or unit systems. Use the same calculator for consistency.\n",
+      "category": "nutrition",
+      "tags": [
+        "BMI calculator",
+        "body mass index",
+        "healthy weight",
+        "health screening"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "BMI Calculator Guide: Understand Your Body Mass Index and Health",
+      "seoDescription": "Learn what your BMI really means, its limitations, and how to use it alongside other metrics for a complete picture of your health and fitness.",
+      "seoKeywords": [
+        "BMI calculator",
+        "body mass index",
+        "healthy weight range",
+        "BMI chart"
+      ]
+    },
+    {
+      "id": "water-intake-hydration-guide",
+      "slug": "water-intake-hydration-guide",
+      "title": "How Much Water Should You Really Drink? A Science-Based Hydration Guide",
+      "excerpt": "Move beyond the outdated eight-glasses-a-day rule. Learn how to calculate your personalized water intake based on body weight, activity, and environment.",
+      "content": "## Introduction: The Foundation of Health You Might Be Neglecting\n\nWater is the most essential nutrient for human life. Even mild dehydration (loss of just 1-2% of body water) can impair concentration, mood, energy levels, and physical performance. CrispCook's **Water Intake Calculator** gives you a personalized, science-based target.\n\n### Why Hydration Matters More Than You Think\n\n*   **Cognitive Function:** Even mild dehydration impairs attention, memory, and reaction time.\n*   **Physical Performance:** Dehydration reduces endurance and accelerates fatigue.\n*   **Digestive Health:** Water is essential for digestion and preventing constipation.\n*   **Skin Health:** Chronic dehydration makes skin look dull.\n*   **Weight Management:** Water increases satiety and slightly boosts metabolism.\n*   **Kidney Health:** Adequate water helps kidneys function optimally.\n\n### Factors That Increase Your Water Needs\n\n*   **Body Weight:** Larger bodies need more water (about 30-35 ml per kg).\n*   **Physical Activity:** Add 350-500 ml for every 30 minutes of exercise.\n*   **Climate and Temperature:** Hot environments increase sweat loss.\n*   **Altitude:** High altitudes increase water needs.\n*   **Pregnancy and Breastfeeding:** Both increase fluid needs.\n\n### How the CrispCook Water Intake Calculator Works\n\n1.  **Enter Your Weight:** This is the primary driver of baseline water needs.\n2.  **Select Your Activity Level:** Choose from sedentary to very active.\n3.  **Get Your Personalized Target:** The result is given in ounces, liters, and practical glasses.\n\n### Signs You May Be Dehydrated\n\n*   **Thirst:** By the time you feel thirsty, you are already mildly dehydrated.\n*   **Urine Color:** Pale straw color indicates good hydration; dark yellow signals dehydration.\n*   **Headaches and Dizziness:** Dehydration reduces blood flow to the brain.\n*   **Fatigue and Brain Fog:** Even mild dehydration drains energy.\n*   **Muscle Cramps:** Often linked to fluid and electrolyte imbalance.\n\n### Practical Tips for Staying Hydrated\n\n1.  **Start Your Day with Water:** Drink a full glass upon waking.\n2.  **Carry a Reusable Bottle:** Having water accessible dramatically increases intake.\n3.  **Set Reminders:** Use phone alarms or apps.\n4.  **Flavor Your Water:** Add lemon, cucumber, or mint.\n5.  **Eat Water-Rich Foods:** About 20% of daily water intake comes from food.\n\n### Hydration Myths Debunked\n\n*   **Myth: Coffee dehydrates you.** Fact: Coffee still contributes positively to hydration.\n*   **Myth: You need 8 glasses exactly.** Fact: Individual needs vary widely.\n*   **Myth: If you are thirsty, you are dangerously dehydrated.** Fact: Thirst is a normal early warning system.\n\n### Conclusion: Make Hydration a Habit\n\nProper hydration is one of the simplest, most impactful things you can do for your health.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** Does coffee or tea count toward my daily water intake?\n    **A:** Yes. While caffeine has a mild diuretic effect, the water content still contributes positively.\n2.  **Q:** How can I tell if I am drinking enough water?\n    **A:** Check your urine color. Pale straw color indicates good hydration.\n3.  **Q:** Should I drink more water in hot weather?\n    **A:** Yes. Hot conditions significantly increase sweat loss and water needs.\n4.  **Q:** Can drinking more water help me lose weight?\n    **A:** Water supports weight management by increasing satiety. Drinking before meals may reduce calorie intake.\n5.  **Q:** Is it dangerous to drink too much water?\n    **A:** Overhydration is possible but rare. Spread intake throughout the day.\n",
+      "category": "nutrition",
+      "tags": [
+        "water intake calculator",
+        "hydration",
+        "daily water needs",
+        "health"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Water Intake Guide: How Much Water Should You Drink Daily?",
+      "seoDescription": "Learn how to calculate your personalized daily water intake based on weight, activity, and climate. Science-based hydration tips for optimal health and performance.",
+      "seoKeywords": [
+        "water intake calculator",
+        "how much water to drink",
+        "daily hydration needs",
+        "dehydration symptoms"
+      ]
+    },
+    {
+      "id": "air-fryer-conversion-guide",
+      "slug": "air-fryer-conversion-guide",
+      "title": "Air Fryer Conversion: How to Adapt Any Oven Recipe for Crispy Perfection",
+      "excerpt": "Transform your favorite oven recipes into air fryer triumphs. Learn the exact temperature and time adjustments for perfectly crispy, healthier results every time.",
+      "content": "## Introduction: The Air Fryer Revolution in Your Kitchen\n\nAir fryers have transformed home cooking, offering a way to achieve crispy, golden results with a fraction of the oil traditionally needed. CrispCook's **Air Fryer Conversion Calculator** takes the guesswork out of converting oven recipes.\n\n### How Air Fryers Work and Why They Cook Differently\n\nAn air fryer is essentially a compact, powerful convection oven. It uses a high-speed fan to circulate hot air rapidly around the food in a small, enclosed space.\n\n*   **Faster Cooking:** Most foods cook 20-25% faster.\n*   **Crispier Exterior:** The rapid air flow dehydrates the surface of food quickly.\n*   **Smaller Capacity:** Heat reaches food from all sides efficiently.\n*   **More Even Browning:** The circulating air eliminates hot spots.\n\n### The Two Golden Rules of Air Fryer Conversion\n\n**Rule 1: Reduce the Temperature**\nLower the oven temperature by **25F (about 15C)**.\n\n**Rule 2: Reduce the Time**\nCut the cooking time by **20% (about one-fifth)**.\n\n### Food-by-Food Conversion Guide\n\n**Chicken and Poultry:** Temperature: Reduce by 25F. Time: Check at 75% of original. Pat chicken dry for crispiest skin.\n\n**Frozen Foods (fries, nuggets):** Temperature: 380-400F. Time: 8-12 minutes for fries. Shake basket halfway.\n\n**Vegetables:** Temperature: 375F. Time: 10-15 minutes. Toss with small amount of oil.\n\n**Fish and Seafood:** Temperature: 375F. Time: 8-12 minutes depending on thickness.\n\n### Essential Air Frying Tips\n\n1.  **Do Not Overcrowd the Basket:** Air needs to circulate freely.\n2.  **Preheat the Air Fryer:** Most benefit from a 2-3 minute preheat.\n3.  **Shake or Flip Halfway:** For even cooking and browning.\n4.  **Use a Little Oil:** A light spray dramatically improves crispiness.\n5.  **Pat Foods Dry Before Cooking:** Moisture is the enemy of crispiness.\n6.  **Check Early:** Use a meat thermometer for accuracy.\n\n### Common Air Fryer Mistakes\n\n*   **Using Too Much Oil:** A light spray is sufficient.\n*   **Cooking Wet Batters:** Wet batters drip through the basket.\n*   **Not Cleaning Between Batches:** Leftover crumbs burn and smoke.\n*   **Ignoring Smoke Points:** Add water to bottom drawer to prevent smoking.\n\n### Conclusion: Unlock a New World of Cooking\n\nThe air fryer is one of the most versatile tools in the modern kitchen.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** Can I cook anything in an air fryer?\n    **A:** Most foods cook well. Wet batters and high liquid content foods are not suitable.\n2.  **Q:** Do I need to flip food in an air fryer?\n    **A:** Yes. Flipping ensures even browning.\n3.  **Q:** Why does my air fryer smoke?\n    **A:** Smoke occurs when fat or oil drips and burns. Add water to bottom drawer.\n4.  **Q:** Can I use aluminum foil or parchment paper?\n    **A:** Yes, but weight them down with food.\n5.  **Q:** Is air frying healthier than deep frying?\n    **A:** Yes. Air frying uses 70-80% less oil.\n",
+      "category": "guides",
+      "tags": [
+        "air fryer conversion",
+        "air fryer tips",
+        "cooking guide",
+        "healthy cooking"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Air Fryer Conversion Guide: Adapt Oven Recipes for Perfect Results",
+      "seoDescription": "Learn the exact temperature and time adjustments to convert any oven recipe for your air fryer. Get crispy, healthier results with our complete conversion guide.",
+      "seoKeywords": [
+        "air fryer conversion",
+        "oven to air fryer",
+        "air fryer temperature",
+        "air fryer cooking time"
+      ]
+    },
+    {
+      "id": "coffee-ratio-brewing-guide",
+      "slug": "coffee-ratio-brewing-guide",
+      "title": "The Golden Coffee Ratio: How to Brew the Perfect Cup Every Time",
+      "excerpt": "Stop guessing your coffee-to-water ratio. Learn the science behind the perfect brew and how to dial in your ideal cup using precise measurements.",
+      "content": "## Introduction: The Pursuit of the Perfect Cup\n\nIf your morning coffee tastes bitter, sour, weak, or just underwhelming, the problem is almost certainly your ratio. The **coffee-to-water ratio** is the single most influential variable in brewing. CrispCook's **Coffee-to-Water Ratio Calculator** eliminates the guesswork.\n\n### Why the Coffee-to-Water Ratio Matters So Much\n\nCoffee brewing is an extraction process. Hot water dissolves soluble compounds from the ground coffee — acids, sugars, lipids, and bitter compounds — in that order.\n\n*   **Too much water:** Over-extracted, watery, bitter coffee.\n*   **Too much coffee:** Under-extracted, sour, astringent coffee.\n*   **The sweet spot:** A balanced ratio allows full extraction of desirable compounds.\n\n### Understanding the Golden Ratio\n\nThe widely accepted Golden Ratio is **1 gram of coffee for every 15-18 grams of water (1:15 to 1:18)**.\n\n*   **1:15 (Stronger):** Bold, intense. Ideal for those who add milk and sugar.\n*   **1:16 (Balanced):** The most popular all-around ratio.\n*   **1:17-1:18 (Lighter):** Lighter, more tea-like cup. Excellent for specialty coffees.\n\n### Why You Should Weigh, Not Scoop\n\nVolume measurements are notoriously inconsistent for coffee:\n\n*   **Density Varies:** Different beans have different densities.\n*   **Grind Size Affects Volume:** Fine espresso grind packs tightly.\n*   **Settling and Packing:** How tightly you pack grounds changes amounts.\n\nA digital kitchen scale that measures in grams eliminates all variables.\n\n### How to Use the CrispCook Coffee Ratio Calculator\n\n1.  **Choose Your Brew Method:** Different methods benefit from slightly different ratios.\n2.  **Enter Your Water Amount:** Enter how much water your mug or carafe holds.\n3.  **Or Enter Your Coffee Amount:** Enter coffee grounds amount.\n4.  **Get Your Ratio:** The calculator provides precise grams of coffee and water.\n\n### Ratio Guidelines for Different Brew Methods\n\n**Pour-Over (V60, Chemex, Kalita):** Ratio 1:15 to 1:17. Grind: Medium-fine.\n\n**Automatic Drip Machine:** Ratio 1:15 to 1:16. Grind: Medium.\n\n**French Press:** Ratio 1:15 to 1:17. Grind: Coarse.\n\n**AeroPress:** Ratio 1:14 to 1:16. Grind: Medium-fine.\n\n**Cold Brew:** Ratio 1:4 to 1:8 (concentrate) or 1:10 to 1:12 (ready to drink). Grind: Very coarse.\n\n**Espresso:** Ratio 1:2. Grind: Fine. Requires 9 bars of pressure.\n\n### Other Variables That Affect Your Brew\n\n*   **Grind Size:** Controls extraction rate.\n*   **Water Temperature:** Ideal range is 195-205F (90-96C).\n*   **Water Quality:** Use filtered water if tap water tastes unpleasant.\n*   **Bean Freshness:** Buy freshly roasted beans and grind just before brewing.\n*   **Brew Time:** Longer brew times extract more.\n\n### How to Dial In Your Perfect Cup\n\n1.  **Start at 1:16:** Brew a cup using the balanced ratio.\n2.  **Taste and Diagnose:**\n    *   **Sour, salty, lacks sweetness:** Under-extracted. Finer grind or more coffee.\n    *   **Bitter, astringent, dry:** Over-extracted. Coarser grind or less coffee.\n3.  **Change One Variable at a Time:** Adjust one variable per cup.\n4.  **Take Notes:** Keep a log of ratios and tasting notes.\n\n### Conclusion: The Journey to Great Coffee\n\nBrewing exceptional coffee at home is about precision and consistency.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** What is the golden ratio for coffee?\n    **A:** 1 part coffee to 15-18 parts water (1:15 to 1:18). Start at 1:16.\n2.  **Q:** How much coffee for one cup?\n    **A:** For 240 ml at 1:16, use about 15 grams of ground coffee.\n3.  **Q:** Why weigh instead of scoops?\n    **A:** Density varies. Weighing eliminates variables and ensures consistency.\n4.  **Q:** Does grind size affect the ratio?\n    **A:** Grind size affects extraction rate, not the ratio.\n5.  **Q:** What water temperature is best?\n    **A:** 195-205F (90-96C). Let boiled water sit 30 seconds before pouring.\n",
+      "category": "guides",
+      "tags": [
+        "coffee ratio",
+        "coffee brewing",
+        "golden ratio coffee",
+        "pour over"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Coffee Ratio Guide: How to Brew the Perfect Cup Every Time",
+      "seoDescription": "Master the coffee-to-water ratio for cafe-quality coffee at home. Learn the golden ratio, brewing tips for every method, and how to dial in your perfect cup.",
+      "seoKeywords": [
+        "coffee to water ratio",
+        "golden ratio coffee",
+        "coffee brewing guide",
+        "pour over ratio"
+      ]
+    },
+    {
+      "id": "body-fat-calculator-guide",
+      "slug": "body-fat-calculator-guide",
+      "title": "Body Fat Percentage: What It Is, How to Measure It, and Why It Matters",
+      "excerpt": "Go beyond the scale. Learn how to estimate your body fat percentage accurately at home and why this number tells a far more important story than weight alone.",
+      "content": "## Introduction: Why the Scale Lies to You\n\nThe bathroom scale is one of the most misleading tools in health and fitness. It tells you your total weight, but that number includes muscle, fat, bone, water, and organs. Two people can weigh exactly the same and look completely different. This is because body composition (the ratio of fat to lean mass) matters far more than total weight. **Body fat percentage** is the metric that reveals the real story. CrispCook's **Body Fat Percentage Calculator** helps you estimate this crucial number at home using the proven U.S. Navy method.\n\n### Why Body Fat Percentage Is More Important Than Weight\n\n*   **Distinguishes Fat from Muscle:** A person who loses 5 kg of fat and gains 5 kg of muscle looks dramatically different, even though the scale has not moved.\n*   **More Accurate Health Indicator:** Health risks are linked to excess body fat, particularly visceral fat around the organs.\n*   **Tracks Meaningful Progress:** During fitness programs, body fat percentage can decrease even when weight stays the same.\n*   **Sets Realistic Goals:** Knowing your body fat percentage helps set meaningful targets.\n\n### Healthy Body Fat Percentage Ranges\n\n**For Men:**\n*   **Essential Fat:** 2-5%\n*   **Athletes:** 6-13%\n*   **Fitness:** 14-17%\n*   **Average/Acceptable:** 18-24%\n*   **Obese:** 25% and above\n\n**For Women:**\n*   **Essential Fat:** 10-13%\n*   **Athletes:** 14-20%\n*   **Fitness:** 21-24%\n*   **Average/Acceptable:** 25-31%\n*   **Obese:** 32% and above\n\n### How the U.S. Navy Method Works\n\nThe U.S. Navy method uses circumference measurements taken with a soft tape measure:\n\n**For Men:**\n*   Neck circumference\n*   Waist circumference (at navel)\n*   Height\n\n**For Women:**\n*   Neck circumference\n*   Waist circumference (narrowest point)\n*   Hip circumference (widest point)\n*   Height\n\nThese measurements are entered into a validated formula that estimates body fat percentage.\n\n### How to Take Accurate Measurements\n\n1.  **Use a Flexible, Non-Stretch Tape:** A soft vinyl or fiberglass tape measure.\n2.  **Measure Against Bare Skin:** Do not measure over clothing.\n3.  **Keep Tape Level and Snug:** Do not compress the skin.\n4.  **Measure at Consistent Points:** Use the same landmarks each time.\n5.  **Take Measurements in the Morning:** Before eating or drinking, after using the restroom.\n6.  **Have Someone Help:** Especially for neck measurements.\n\n### Other Methods for Measuring Body Fat\n\n*   **Skinfold Calipers:** Pinches skin at specific sites. Accurate with trained technician.\n*   **Bioelectrical Impedance (BIA):** Scales and handheld devices. Convenient but affected by hydration.\n*   **DEXA Scan:** X-ray based. Most accurate but expensive.\n*   **Hydrostatic Weighing:** Underwater weighing. Very accurate but impractical.\n\n### How to Use Body Fat Percentage Data\n\n1.  **Focus on Trends, Not Single Numbers:** Track over weeks and months.\n2.  **Combine with Other Metrics:** Use alongside weight, waist circumference, photos, and how clothes fit.\n3.  **Set Process Goals:** Focus on habits (nutrition, training, sleep) rather than outcome goals.\n4.  **Understand Healthy Ranges:** Aim for fitness or average ranges for long-term health.\n5.  **Recalculate Every 4-6 Weeks:** Body fat changes slowly.\n\n### Important Health Disclaimer\n\nBody fat calculators provide estimates. The Navy method has an error margin of about 3-4%. For medical-grade accuracy, consult a professional.\n\n### Conclusion: The Real Metric That Matters\n\nBody fat percentage provides insight that the scale cannot. It reveals whether weight changes come from fat or muscle.\n\n## Frequently Asked Questions (FAQs)\n\n1.  **Q:** How accurate is the U.S. Navy body fat method?\n    **A:** It has an error margin of about 3-4%. It is most accurate when measurements are taken consistently.\n2.  **Q:** What is a healthy body fat percentage?\n    **A:** For men, 10-20%. For women, 18-28%. Athletes may be lower.\n3.  **Q:** Can I trust BIA scales?\n    **A:** BIA scales are convenient but can be affected by hydration, food, and time of day. Track trends, not single readings.\n4.  **Q:** How often should I measure body fat?\n    **A:** Every 4-6 weeks. Body fat changes slowly; measuring more frequently leads to frustration.\n5.  **Q:** Why is my body fat percentage different on different tools?\n    **A:** Different methods use different formulas and data. Pick one method and stick with it for consistency.\n",
+      "category": "nutrition",
+      "tags": [
+        "body fat calculator",
+        "body fat percentage",
+        "navy method",
+        "body composition"
+      ],
+      "published": true,
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "author": "CrispCook Editorial Team",
+      "seoTitle": "Body Fat Calculator Guide: Understand and Measure Body Fat Percentage",
+      "seoDescription": "Learn how to estimate your body fat percentage at home using the U.S. Navy method. Understand healthy ranges, measurement tips, and why body composition matters more than weight.",
+      "seoKeywords": [
+        "body fat calculator",
+        "body fat percentage",
+        "navy method body fat",
+        "body composition",
+        "lean body mass"
+      ]
+    }
+  ]
+}

@@ -15,6 +15,14 @@ export interface AdminCredentials {
 // Synchronous fallback for layout/non-async usages if needed, but we'll prioritize async
 function getAdminCredentialsSync(): AdminCredentials {
   try {
+    const fs = require("fs");
+    if (!fs.existsSync(adminPath)) {
+      const defaultPath = path.join(process.cwd(), "content-default", "admin.json");
+      if (fs.existsSync(defaultPath)) {
+        fs.mkdirSync(path.dirname(adminPath), { recursive: true });
+        fs.copyFileSync(defaultPath, adminPath);
+      }
+    }
     const data = readFileSync(adminPath, "utf-8");
     return JSON.parse(data) as AdminCredentials;
   } catch {
@@ -28,6 +36,15 @@ function getAdminCredentialsSync(): AdminCredentials {
 
 export async function getAdminCredentials(): Promise<AdminCredentials> {
   try {
+    const exists = await fs.access(adminPath).then(() => true).catch(() => false);
+    if (!exists) {
+      const defaultPath = path.join(process.cwd(), "content-default", "admin.json");
+      const defaultExists = await fs.access(defaultPath).then(() => true).catch(() => false);
+      if (defaultExists) {
+        await fs.mkdir(path.dirname(adminPath), { recursive: true });
+        await fs.copyFile(defaultPath, adminPath);
+      }
+    }
     const data = await fs.readFile(adminPath, "utf-8");
     return JSON.parse(data) as AdminCredentials;
   } catch {

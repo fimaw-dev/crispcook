@@ -1,0 +1,37 @@
+{
+  "siteName": "CrispCook",
+  "tagline": "Free Cooking, Kitchen & Nutrition Tools",
+  "description": "CrispCook is a free suite of practical cooking, baking, kitchen, and nutrition calculators built to help home cooks make faster, more accurate decisions.",
+  "keywords": [
+    "cooking calculator",
+    "kitchen tools",
+    "recipe converter",
+    "nutrition calculator",
+    "calorie calculator",
+    "macro calculator",
+    "free online tools"
+  ],
+  "logoText": "🍳",
+  "logoUrl": "",
+  "faviconUrl": "/favicon.ico",
+  "siteUrl": "https://crispcook.com",
+  "author": "CrispCook Editorial Team",
+  "email": "hello@crispcook.com",
+  "locale": "en_US",
+  "themeColor": "#059669",
+  "twitterHandle": "",
+  "social": {
+    "twitter": "",
+    "pinterest": "",
+    "facebook": ""
+  },
+  "googleSiteVerification": "",
+  "ads": {
+    "publisherId": "ca-pub-2475160357256110",
+    "homepageBannerSlot": "",
+    "categoryBannerSlot": "",
+    "toolInlineSlot": "",
+    "toolSidebarSlot": "",
+    "toolsIndexSlot": ""
+  }
+}
