@@ -48,11 +48,18 @@ export function hashValue(value: string) {
   return createHash("sha256").update(value).digest("hex");
 }
 
-export async function isValidAdminLogin(password: string, username?: string) {
+export async function isValidAdminLogin(password: string, handle?: string) {
   const creds = await getAdminCredentials();
-  if (username && username.trim().toLowerCase() !== creds.username.trim().toLowerCase()) {
-    return false;
+  
+  if (handle) {
+    const isEmailFormat = handle.includes("@");
+    const targetValue = isEmailFormat ? creds.email : creds.username;
+    
+    if (handle.trim().toLowerCase() !== targetValue.trim().toLowerCase()) {
+      return false;
+    }
   }
+
   const hashed = hashValue(password);
   return hashed === creds.passwordHash;
 }
