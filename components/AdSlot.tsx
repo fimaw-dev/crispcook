@@ -17,9 +17,6 @@
 import { useEffect } from "react";
 import { site } from "@/lib/site";
 
-const isConfigured =
-  site.adsensePublisherId && !site.adsensePublisherId.includes("0000000000000000");
-
 const hasLiveSlot = (slot?: string) => Boolean(slot && slot.trim());
 
 declare global {
@@ -39,7 +36,8 @@ export function AdSlot({
   className?: string;
   label?: boolean;
 }) {
-  const canRenderLiveAd = isConfigured && hasLiveSlot(slot);
+  const isConfigured = site.adsensePublisherId && site.adsensePublisherId.trim() !== "" && !site.adsensePublisherId.includes("0000000000000000") && site.adsensePublisherId !== "ca-pub-2475160357256110";
+  const canRenderLiveAd = Boolean(isConfigured && hasLiveSlot(slot));
 
   useEffect(() => {
     if (!canRenderLiveAd) return;
