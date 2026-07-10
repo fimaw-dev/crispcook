@@ -5,27 +5,27 @@ import { ToolsBrowser } from "@/components/ToolsBrowser";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { AdSlot } from "@/components/AdSlot";
 
-export const metadata: Metadata = {
-  title: "All Cooking, Kitchen & Nutrition Calculators",
-  description:
-    "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
-  alternates: { canonical: "/tools" },
-  openGraph: {
-    type: "website",
-    title: "All Cooking, Kitchen & Nutrition Calculators",
-    description:
-      "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
-    url: "/tools",
-    images: [{ url: `${site.url}/opengraph-image` }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "All Cooking, Kitchen & Nutrition Calculators",
-    description:
-      "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.",
-    images: [`${site.url}/opengraph-image`],
-  },
-};
+const title = "All Cooking, Kitchen & Nutrition Calculators";
+const description = "Browse all 30 free CrispCook calculators and converters for cooking, baking and healthy nutrition — recipe scaling, calories, macros, measurements and more.";
+
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const { site: s } = await import("@/lib/site");
+  const t = typeof title !== 'undefined' ? title : (s.name || "CrispCook");
+  const d = typeof description !== 'undefined' ? description : s.description;
+  const p = typeof title !== 'undefined' ? "/" + t.toLowerCase().replace(/[^a-z0-9]+/g, '-') : "/";
+  const fTitle = t === s.name ? t : (t + " | " + s.name);
+  
+  return {
+    title: fTitle,
+    description: d,
+    alternates: { canonical: s.url + p },
+    openGraph: { type: "website", title: fTitle, description: d, url: s.url + p },
+    twitter: { card: "summary_large_image", title: fTitle, description: d },
+  };
+}
 
 export default function ToolsPage() {
   const itemListJsonLd = {

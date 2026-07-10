@@ -7,22 +7,24 @@ import { parseSimpleMarkdown } from "@/lib/markdown";
 const title = "Terms of Use";
 const description = `The terms and conditions for using ${site.name} and its free cooking and nutrition tools.`;
 
-export const metadata: Metadata = {
-  title,
-  description,
-  alternates: { canonical: "/terms" },
-  openGraph: {
-    type: "website",
-    title: `${title} | ${site.name}`,
-    description,
-    url: "/terms",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${title} | ${site.name}`,
-    description,
-  },
-};
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const { site: s } = await import("@/lib/site");
+  const t = typeof title !== 'undefined' ? title : (s.name || "CrispCook");
+  const d = typeof description !== 'undefined' ? description : s.description;
+  const p = typeof title !== 'undefined' ? "/" + t.toLowerCase().replace(/[^a-z0-9]+/g, '-') : "/";
+  const fTitle = t === s.name ? t : (t + " | " + s.name);
+  
+  return {
+    title: fTitle,
+    description: d,
+    alternates: { canonical: s.url + p },
+    openGraph: { type: "website", title: fTitle, description: d, url: s.url + p },
+    twitter: { card: "summary_large_image", title: fTitle, description: d },
+  };
+}
 
 export default async function TermsPage() {
   const pages = await getPagesData();

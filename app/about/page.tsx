@@ -7,24 +7,24 @@ import { parseSimpleMarkdown } from "@/lib/markdown";
 const title = "About";
 const description = `Learn about ${site.name} — a free collection of cooking, baking and nutrition calculators built to help home cooks and health-conscious people every day.`;
 
-export const metadata: Metadata = {
-  title,
-  description,
-  alternates: { canonical: "/about" },
-  openGraph: {
-    type: "website",
-    title: `${title} | ${site.name}`,
-    description,
-    url: "/about",
-    images: [{ url: `${site.url}/opengraph-image` }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: `${title} | ${site.name}`,
-    description,
-    images: [`${site.url}/opengraph-image`],
-  },
-};
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
+
+export async function generateMetadata(): Promise<Metadata> {
+  const { site: s } = await import("@/lib/site");
+  const t = typeof title !== 'undefined' ? title : (s.name || "CrispCook");
+  const d = typeof description !== 'undefined' ? description : s.description;
+  const p = typeof title !== 'undefined' ? "/" + t.toLowerCase().replace(/[^a-z0-9]+/g, '-') : "/";
+  const fTitle = t === s.name ? t : (t + " | " + s.name);
+  
+  return {
+    title: fTitle,
+    description: d,
+    alternates: { canonical: s.url + p },
+    openGraph: { type: "website", title: fTitle, description: d, url: s.url + p },
+    twitter: { card: "summary_large_image", title: fTitle, description: d },
+  };
+}
 
 export default async function AboutPage() {
   const pages = await getPagesData();
