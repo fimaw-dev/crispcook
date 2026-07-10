@@ -34,13 +34,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       title,
       description: tool.description,
       url,
-      images: [{ url: `${site.url}/opengraph-image` }],
+      images: [{ url: tool.ogImage ? `${site.url}${tool.ogImage}` : `${site.url}/opengraph-image` }],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description: tool.description,
-      images: [`${site.url}/opengraph-image`],
+      images: [tool.ogImage ? `${site.url}${tool.ogImage}` : `${site.url}/opengraph-image`],
     },
   };
 }

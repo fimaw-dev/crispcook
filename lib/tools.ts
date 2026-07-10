@@ -44,6 +44,7 @@ export interface Tool {
   related?: string[];
   /** Marks the most useful tools for the homepage spotlight. */
   featured?: boolean;
+  ogImage?: string;
 }
 
 export const categories: Category[] = [
